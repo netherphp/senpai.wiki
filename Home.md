@@ -34,4 +34,4 @@ It dumps a tree of your code out to the console. That is about the extent of wha
 
 - `$ senpai build`
 
-![](https://cloud.githubusercontent.com/assets/881944/17720515/29397706-63e8-11e6-8d47-517743c4e461.png)
+[![Console Output](https://cloud.githubusercontent.com/assets/881944/17720515/29397706-63e8-11e6-8d47-517743c4e461.png)](https://cloud.githubusercontent.com/assets/881944/17720515/29397706-63e8-11e6-8d47-517743c4e461.png)
